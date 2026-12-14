@@ -1,0 +1,12 @@
+﻿Loading Excel (takes a minute or two)...
+Loaded 541,909 rows into retail.db. Results are in C:\Users\agarw\OneDrive\Desktop\retail-segmentation\sql\output
+   revenue  orders  customers  repeat_customers
+8267890.21   18258       4322              2819
+
+SQL compared with Power BI:
+overall_kpis                 1 of 1     rows  MATCH
+monthly_kpis                13 of 13    rows  MATCH
+country_revenue             37 of 37    rows  MATCH
+top_products                10 of 10    rows  MATCH
+customer_segments         4322 of 4322  rows  MATCH
+cohort_retention_long       78 of 78    rows  MATCH
