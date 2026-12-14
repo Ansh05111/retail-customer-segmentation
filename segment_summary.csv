@@ -1,0 +1,8 @@
+segment,customers,revenue,median_recency_days,median_orders,median_spend,customer_share_pct,revenue_share_pct,suggested_action
+Champions,1015,5545263.0,11.0,7.0,2412.9,23.5,67.1,Reward and ask for referrals; protect from heavy discounting
+At risk,754,819532.4,138.5,3.0,689.4,17.4,9.9,Win-back message; they used to buy often
+Loyal,264,692643.8,50.0,5.0,1832.7,6.1,8.4,Upsell and cross-sell; nudge to purchase again soon
+Promising,487,414377.0,17.0,2.0,635.4,11.3,5.0,Build the habit with product recommendations
+Need attention,595,370927.8,53.0,2.0,427.1,13.8,4.5,Time-limited offer to bring them back before they drift
+Hibernating,970,349452.8,234.0,1.0,250.1,22.4,4.2,Low-cost reactivation only; do not spend heavily
+New customers,237,75693.5,20.0,1.0,227.1,5.5,0.9,Welcome series; encourage a second order
